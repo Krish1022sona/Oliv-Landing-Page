@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    padding: 0 5vmax;
+}
+
+hr{
+    color: #f3f4f5;
+}
+
+nav{
+    width: 100%;
+    height: 10vh;
+}
+
+#hero{
+    width: 100%;
+    height: 90vh;
+}
+
+.hover-invert{
+    transition: all 0.3s ease;
+}
+
+.hover-invert:hover{
+    background-color: black;
+    color: white;
+}
+
+#marquee{
+    height: 25vmax;
+}
+
+.animate-marquee{
+    animation: marquee 5s linear infinite;
+}
+
+@keyframes marquee{
+    0%{
+        transform: translate(0, 0);
+    }
+    100%{
+        transform: translate(-100%, 0);
+    }
+}
+
+#cards{
+    width: 100%;
+    height: 40vmax;
+    margin-bottom: 15vmax;
+
+    display: flex;
+    gap: 2vmin;
+}
+
+.card{
+    height: 100%;
+    padding: 2vw;
+    background-color: #F3F4F5;
+}
+
+.card h1{
+    font-size: 2vmax;
+    padding: 2vmin;
+}
+
+.card p,a{
+    font-size: 1.5vmin;
+    max-width: 80%;
+    padding: 2vmin;
+}
+
+.works{
+    width:100%;
+}
+
+.work-container{
+    margin-top: 2vw;
+    display:flex;
+    justify-content: space-between;
+    gap: 2vmin;
+}
+
+
+.work div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.work-img-container{
+    margin-top: 1vw;
+    width: 43vmax;
+    height: 43vmax;
+    overflow: hidden;
+}
+
+.work-img-container img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hover-zoom{
+    transition: all cubic-bezier(0.19, 1, 0.22, 1) 2s;
+}
+
+.hover-zoom:hover{
+    transform: scale(1.1);
+}
+
+.work-content{
+    margin-top: 1vw;
+}
+
+.work-content button{
+    padding: 0.5vmin 2vmin;
+}
+
+#values{
+    width: 100%;
+    margin-top: 5vmax;
+}
+
+#value-grid{
+    width: 100%;
+    height: 100vmin;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 4vmin;
+    grid-template-areas: 
+    "a b c d"
+    "e f g h";
+}
+
+#value-grid div{
+    width: 100%;
+    height: 100%;
+}
+
+#value-services{
+    background-color: #F1F5F9;
+    grid-area: a;
+}
+
+#value-impact{
+    background-color: #F1F6F5;
+    grid-area: b;
+}
+
+#value-honesty{
+    background-color: #F8F8F8;
+    grid-area: c;
+}
+
+#value-collab{
+    background-color: #F8F8F8;
+    grid-area: f;
+}
+
+#value-approach{
+    background-color: #F8EDE3;
+    grid-area: g;
+}
+
+#value-philosophy{
+    background-color: #FFFAE7;
+    grid-area: h;
+}
+
+@media (orientation: portrait) {
+    
+    #nav-menu{
+        flex-direction: column;
+        transform: translate(0, 3vh);
+    }
+
+    #nav-menu h1{
+        display: none;
+    }
+
+    #cards{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .card{
+        height: 40vh;
+    }
+
+    .card p,a{
+        font-size: 1.5vmax;
+    }
+
+    .work-container{
+        flex-direction: column;
+    }
+
+    .work-img-container{
+        width: 100%;
+        height: 40vh;
+    }
+}
+
+@media (orientation: landscape) {
+    .ri-menu-line{
+        display: none;
+    }
+    
+}
