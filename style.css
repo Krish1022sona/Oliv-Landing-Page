@@ -144,9 +144,18 @@ nav{
     "e f g h";
 }
 
-#value-grid div{
+.value-cards{
     width: 100%;
     height: 100%;
+    padding: 2vmax;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.value-cards h1{
+    font-size: 1.5vmax;
+    font-weight: 500;
 }
 
 #value-services{
@@ -210,6 +219,20 @@ nav{
     .work-img-container{
         width: 100%;
         height: 40vh;
+    }
+
+    #value-grid{
+        display: flex;
+        flex-direction: column;
+        height: 300vh
+    }
+
+    .value-cards h1{
+        font-size: 5vmin;
+    }
+
+    #value-p-container{
+        flex-direction: column;
     }
 }
 
