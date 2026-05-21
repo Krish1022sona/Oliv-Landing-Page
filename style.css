@@ -188,57 +188,108 @@ nav{
     grid-area: h;
 }
 
-@media (orientation: portrait) {
-    
-    #nav-menu{
-        flex-direction: column;
-        transform: translate(0, 3vh);
-    }
-
-    #nav-menu h1{
-        display: none;
-    }
-
-    #cards{
-        flex-direction: column;
-        height: auto;
-    }
-
-    .card{
-        height: 40vh;
-    }
-
-    .card p,a{
-        font-size: 1.5vmax;
-    }
-
-    .work-container{
-        flex-direction: column;
-    }
-
-    .work-img-container{
-        width: 100%;
-        height: 40vh;
-    }
-
-    #value-grid{
-        display: flex;
-        flex-direction: column;
-        height: 300vh
-    }
-
-    .value-cards h1{
-        font-size: 5vmin;
-    }
-
-    #value-p-container{
-        flex-direction: column;
-    }
+#team{
+    width: 100%;
 }
 
-@media (orientation: landscape) {
-    .ri-menu-line{
-        display: none;
-    }
-    
+.team-cards{
+    width: 75%;
+    height: 100%;
+}
+
+.team-card{
+    width: 100%;
+    height: 100%;
+    /* background-color:bisque; */
+}
+
+.team-member{
+    width: 100%;
+    height: 90%;
+}
+
+.team-icons{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.team-icons div{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 15%;
+
+    display: flex;
+    justify-content: right;
+    align-items: end;
+    gap: 0.5vmax;
+    padding-bottom: 1vmax;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0,0,0,0.8)
+    );
+
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+}
+
+.team-icons:hover div{
+    transform: translateY(0%);
+}
+
+.team-icons div i{
+    position: relative;
+    z-index: 3;
+    height: 4vmax;
+    max-height: 4vh;
+    max-width: 4vh;
+    width: 4vmax;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: large;
+    background-color: black;
+    border-radius: 50%;
+}
+
+
+.team-icons img{
+    position: absolute;
+    height: 100%;
+    top: 0%;
+}
+
+.team-card button{
+    padding: 0.5vmin 2vmin;
+}
+
+#anette{
+    background: url("https://assets-global.website-files.com/63c3f1995d4c3581bbc944b5/63c68f2ecddac415070de2e8_team-01-p-500.webp");
+    background-size: cover;
+    background-position: center top;
+}
+
+#devon{
+    background: url("https://assets-global.website-files.com/63c3f1995d4c3581bbc944b5/63c68f2e0a57ab81ad90f31f_team-02-p-500.webp");
+    background-size: cover;
+    background-position: center top;
+}
+
+#chris{
+    background: url("https://assets-global.website-files.com/63c3f1995d4c3581bbc944b5/63c68f2ed7fe4b9a5bef7ee1_team-03-p-500.webp");
+    background-size: cover;
+    background-position: center top;
+}
+
+
+
+
+#contact{
+    height: 80vh;
 }

@@ -1,408 +1,446 @@
 <!doctype html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link
-      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
-      rel="stylesheet"
-    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
+    <link rel="stylesheet" href="media.css" />
+</head>
+
+<body>
     <main class="overflow-hidden">
-      <!-- nav bar -->
-      <nav class="flex justify-between">
-        <div class="flex gap-5 items-center">
-          <img
-            class="w-[6vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c3fed42405e70f33df42ee_logo.svg"
-            alt=""
-          />
-          <button
-            class="text-[1vmax] rounded-full bg-[#EdDED5] h-[2vmax] w-[7vmax] min-w-[15ch]"
-          >
-            We are hiring!
-          </button>
-        </div>
-        <div class="flex gap-[1vmax]">
-          <div id="nav-menu" class="flex gap-5 items-center">
-            <i class="mb-[2px] ri-menu-line text-[3vmax]"></i>
-            <h1><a href="#">Work</a></h1>
-            <h1><a href="#">Services</a></h1>
-            <h1><a href="#">About</a></h1>
-            <h1><a href="#">Blog</a></h1>
-            <h1>
-              <a href="#">Pages <i class="ri-arrow-drop-down-line"></i></a>
-            </h1>
-            <h1>
-              <a href="#"
-                >Cart <span class="rounded-full bg-[#EdDED5]">0</span></a
-              >
-            </h1>
-          </div>
-          <div class="flex items-center">
-            <button
-              class="hover-invert text-[1vmax] rounded-full border-black border w-[8vmax] min-w- h-[2vmax]"
-            >
-              Get In Touch
-            </button>
-          </div>
-        </div>
-      </nav>
+        <!-- nav bar -->
+        <nav class="flex justify-between">
+            <div class="flex gap-5 items-center">
+                <img class="w-[6vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c3fed42405e70f33df42ee_logo.svg"
+                    alt="" />
+                <button class="text-[1vmax] rounded-full bg-[#EdDED5] h-[2vmax] w-[7vmax] min-w-[15ch]">
+                    We are hiring!
+                </button>
+            </div>
+            <div class="flex gap-[1vmax]">
+                <div id="nav-menu" class="flex gap-5 items-center">
+                    <i class="mb-[2px] ri-menu-line text-[3vmax]"></i>
+                    <h1><a href="#">Work</a></h1>
+                    <h1><a href="#">Services</a></h1>
+                    <h1><a href="#">About</a></h1>
+                    <h1><a href="#">Blog</a></h1>
+                    <h1>
+                        <a href="#">Pages <i class="ri-arrow-drop-down-line"></i></a>
+                    </h1>
+                    <h1>
+                        <a href="#">Cart <span class="rounded-full bg-[#EdDED5]">0</span></a>
+                    </h1>
+                </div>
+                <div class="flex items-center">
+                    <button
+                        class="hover-invert text-[1vmax] rounded-full border-black border w-[8vmax] min-w- h-[2vmax]">
+                        Get In Touch
+                    </button>
+                </div>
+            </div>
+        </nav>
 
-      <hr />
-      <!-- hero  -->
-      <section id="hero" class="flex flex-col justify-center gap-5">
-        <h1 class="text-[8vmax] max-w-[80vmax]">
-          Building Brands, One Success Story at a Time.
-        </h1>
-        <p class="text-[2vmax] max-w-[50vmax]">
-          Create a Brand That Resonates: We Can Help You Define and Communicate
-          Your Unique Message.
-        </p>
-        <button
-          class="bg-black text-white w-[15vmax] text-[2vmax] h-[5vmax] max-h-[7vh] rounded-full"
-        >
-          Our Services
-        </button>
-      </section>
-
-      <!-- marquee -->
-      <div
-        id="marquee"
-        class="h-[5vmax] flex gap-[2vmax] w-[1000vmax] overflow-x-hidden"
-      >
-        <div class="w-[70vmax] flex gap-[2vmax] animate-marquee">
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce9f1b45e141bf28b5_client-logo-03.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce2c404b364300ba31_client-logo-04.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabe252e43b0c0_client-logo-07.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabef95143b0c1_client-logo-06.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418af3b2b766cebaba02d_client-logo-01.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce6a0062cf2d279e35_client-logo-02.svg"
-            alt=""
-          />
-        </div>
-        <div class="w-[70vmax] flex gap-[2vmax] animate-marquee">
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce9f1b45e141bf28b5_client-logo-03.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce2c404b364300ba31_client-logo-04.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabe252e43b0c0_client-logo-07.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabef95143b0c1_client-logo-06.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418af3b2b766cebaba02d_client-logo-01.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce6a0062cf2d279e35_client-logo-02.svg"
-            alt=""
-          />
-        </div>
-        <div class="w-[70vmax] flex gap-[2vmax] animate-marquee">
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce9f1b45e141bf28b5_client-logo-03.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce2c404b364300ba31_client-logo-04.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabe252e43b0c0_client-logo-07.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabef95143b0c1_client-logo-06.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418af3b2b766cebaba02d_client-logo-01.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce6a0062cf2d279e35_client-logo-02.svg"
-            alt=""
-          />
-        </div>
-        <div class="w-[70vmax] flex gap-[2vmax] animate-marquee">
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce9f1b45e141bf28b5_client-logo-03.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce2c404b364300ba31_client-logo-04.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabe252e43b0c0_client-logo-07.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabef95143b0c1_client-logo-06.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418af3b2b766cebaba02d_client-logo-01.svg"
-            alt=""
-          />
-          <img
-            class="w-[10vmax]"
-            src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce6a0062cf2d279e35_client-logo-02.svg"
-            alt=""
-          />
-        </div>
-      </div>
-
-      <!-- cards-->
-      <section id="cards">
-        <div class="card">
-          <h1>Brand Strategy</h1>
-          <p>
-            We help businesses define their unique brand message and branding
-            positioning.
-          </p>
-          <a href="#"><u>About Strategy</u></a>
-        </div>
-        <div class="card">
-          <h1>Visual Identity</h1>
-          <p>
-            We create visual elements such as logos, packaging, and marketing
-            materials for your brand.
-          </p>
-          <a href="#"><u>About Identity</u></a>
-        </div>
-        <div class="card">
-          <h1>Digital Marketing</h1>
-          <p>
-            We help businesses to promote their brand online and create engaging
-            digital experiences.
-          </p>
-          <a href="#"><u>About Marketing</u></a>
-        </div>
-        <div class="card">
-          <h1>Brand Management</h1>
-          <p>
-            We help businesses to implement their brand across all touchpoints
-            and ensure consistency.
-          </p>
-          <a href="#"><u>About Management</u></a>
-        </div>
-      </section>
-
-      <!-- works -->
-      <section id="works">
-        <h1 class="" style="margin-bottom: 5vmax">Our Works</h1>
         <hr />
-        <div style="margin: 3vmax 0" class="flex justify-between items-center">
-          <h1 class="text-[4vmax]">Selected Work</h1>
-          <button
-            class="hover-invert border w-[8vmax] h-[3vmax] text-[1.2vmax] rounded-full"
-          >
-            All Work
-          </button>
-        </div>
-        <div class="work-container">
-          <div class="work">
-            <div class="work-img-container">
-              <img
-                class="hover-zoom"
-                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b981e34f347cacdc73b6_project-01-thumb.webp"
-                alt=""
-              />
-            </div>
-            <div class="work-content">
-              <h1>Invision Studio</h1>
-              <button class="hover-invert border rounded-full">
-                Marketing
-              </button>
-            </div>
-          </div>
-          <div class="work">
-            <div class="work-img-container">
-              <img
-                class="hover-zoom"
-                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b96d86c0c985079d8d60_project-02-thumb.webp"
-                alt=""
-              />
-            </div>
-            <div class="work-content">
-              <h1>Square Media</h1>
-              <button class="hover-invert border rounded-full">Branding</button>
-            </div>
-          </div>
-        </div>
-        <div class="work-container">
-          <div class="work">
-            <div class="work-img-container">
-              <img
-                class="hover-zoom"
-                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b953a2c1a5706f63bbe1_project-03-thumb.webp"
-                alt=""
-              />
-            </div>
-            <div class="work-content">
-              <h1>Vision Design</h1>
-              <button class="hover-invert border rounded-full">
-                Social Media
-              </button>
-            </div>
-          </div>
-          <div class="work">
-            <div class="work-img-container">
-              <img
-                class="hover-zoom"
-                src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b943f334e17d7007a0ea_project-04-thumb.webp"
-                alt=""
-              />
-            </div>
-            <div class="work-content">
-              <h1>Design Bros</h1>
-              <button class="hover-invert border rounded-full">Branding</button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- values -->
-      <section id="values">
-        <h1 style="margin-bottom: 3vmax">Our Values</h1>
-        <hr style="margin-bottom: 3vmax" />
-        <div id="value-grid">
-          <div id="value-services" class="value-cards">
-            <p>SERVICES</p>
-            <h1>OUR APPROACH TO BRANDING</h1>
-            <button
-              class="w-[16ch] bg-black text-white rounded-full h-[3vmax] min-h-[4vh]"
-            >
-              About Øliv <span><i class="ri-arrow-right-up-line"></i></span>
+        <!-- hero  -->
+        <section id="hero" class="flex flex-col justify-center gap-5">
+            <h1 class="text-[8vmax] max-w-[80vmax]">
+                Building Brands, One Success Story at a Time.
+            </h1>
+            <p class="text-[2vmax] max-w-[50vmax]">
+                Create a Brand That Resonates: We Can Help You Define and Communicate
+                Your Unique Message.
+            </p>
+            <button class="bg-black text-white w-[15vmax] text-[2vmax] h-[5vmax] max-h-[7vh] rounded-full">
+                Our Services
             </button>
-          </div>
-          <div id="value-impact" class="value-cards">
-            <p>HELPING BRANDS STAND OUT</p>
-            <div>
-              <h1>BOLD MOVES,</h1>
-              <h1>BIG IMPACT.</h1>
+        </section>
+
+        <!-- marquee -->
+        <div id="marquee" class="h-[5vmax] flex gap-[2vmax] w-[1000vmax] overflow-x-hidden">
+            <div class="w-[70vmax] flex gap-[2vmax] animate-marquee">
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce9f1b45e141bf28b5_client-logo-03.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce2c404b364300ba31_client-logo-04.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabe252e43b0c0_client-logo-07.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabef95143b0c1_client-logo-06.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418af3b2b766cebaba02d_client-logo-01.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce6a0062cf2d279e35_client-logo-02.svg"
+                    alt="" />
             </div>
-          </div>
-          <div id="value-honesty" class="value-cards">
-            <p>HOW WE WORK WITH OUT CLIENT</p>
-            <div>
-              <h1>HONESTY IS THE</h1>
-              <h1>BEST POLICY.</h1>
+            <div class="w-[70vmax] flex gap-[2vmax] animate-marquee">
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce9f1b45e141bf28b5_client-logo-03.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce2c404b364300ba31_client-logo-04.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabe252e43b0c0_client-logo-07.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabef95143b0c1_client-logo-06.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418af3b2b766cebaba02d_client-logo-01.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce6a0062cf2d279e35_client-logo-02.svg"
+                    alt="" />
             </div>
-          </div>
-          <div id="value-collab" class="value-cards">
-            <p>COLLABORATION IS KEY</p>
-            <div>
-              <h1>BUILDING STRONG</h1>
-              <h1>PARTNERSHIPS.</h1>
+            <div class="w-[70vmax] flex gap-[2vmax] animate-marquee">
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce9f1b45e141bf28b5_client-logo-03.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce2c404b364300ba31_client-logo-04.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabe252e43b0c0_client-logo-07.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabef95143b0c1_client-logo-06.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418af3b2b766cebaba02d_client-logo-01.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce6a0062cf2d279e35_client-logo-02.svg"
+                    alt="" />
             </div>
-          </div>
-          <div id="value-approach" class="value-cards">
-            <p>OUR APPROACH</p>
-            <div>
-              <h1>ACHIEVING</h1>
-              <h1>REAL RESULTS.</h1>
+            <div class="w-[70vmax] flex gap-[2vmax] animate-marquee">
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce9f1b45e141bf28b5_client-logo-03.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce2c404b364300ba31_client-logo-04.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabe252e43b0c0_client-logo-07.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabef95143b0c1_client-logo-06.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418af3b2b766cebaba02d_client-logo-01.svg"
+                    alt="" />
+                <img class="w-[10vmax]"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce6a0062cf2d279e35_client-logo-02.svg"
+                    alt="" />
             </div>
-          </div>
-          <div id="value-philosophy" class="value-cards">
-            <p>OUR PHILOSOPHY</p>
-            <div>
-              <h1>BUILDING TRUST,</h1>
-              <h1>NOT PITCHING.</h1>
-            </div>
-          </div>
         </div>
 
-        <div class="flex flex-col justify-center items-center gap-5" style="margin: 5vmax 0">
-          <h1 class="text-[3vmax] max-w-[50vmax] font-semibold" style="margin-top: 5vmax;">
-            Crafting Exceptional Digital Experiences Across All Platforms: Our
-            Goal at Øliv.
-          </h1>
-          <div id="value-p-container" class="flex gap-5 max-w-[50vmax]">
-            <p>
-              At Øliv, our goal is to craft exceptional digital experiences
-              across all platforms. In today's digitally driven world, having a
-              strong online presence is paramount for businesses to connect with
-              their target audience effectively. We understand the importance of
-              delivering seamless and engaging experiences that leave a lasting
-              impression.
-            </p>
-            <p>
-              Our team of skilled designers, developers, and digital strategists
-              collaborate to create customized digital solutions tailored to
-              your unique business needs. Whether it's designing a user-friendly
-              website, developing a mobile application, or enhancing your
-              e-commerce platform, we strive to provide solutions that not only
-              meet but exceed your expectations.
-            </p>
-          </div>
+        <!-- cards-->
+        <section id="cards">
+            <div class="card">
+                <h1>Brand Strategy</h1>
+                <p>
+                    We help businesses define their unique brand message and branding
+                    positioning.
+                </p>
+                <a href="#"><u>About Strategy</u></a>
+            </div>
+            <div class="card">
+                <h1>Visual Identity</h1>
+                <p>
+                    We create visual elements such as logos, packaging, and marketing
+                    materials for your brand.
+                </p>
+                <a href="#"><u>About Identity</u></a>
+            </div>
+            <div class="card">
+                <h1>Digital Marketing</h1>
+                <p>
+                    We help businesses to promote their brand online and create engaging
+                    digital experiences.
+                </p>
+                <a href="#"><u>About Marketing</u></a>
+            </div>
+            <div class="card">
+                <h1>Brand Management</h1>
+                <p>
+                    We help businesses to implement their brand across all touchpoints
+                    and ensure consistency.
+                </p>
+                <a href="#"><u>About Management</u></a>
+            </div>
+        </section>
+
+        <!-- works -->
+        <section id="works">
+            <h1 class="" style="margin-bottom: 5vmax">Our Works</h1>
+            <hr />
+            <div style="margin: 3vmax 0" class="flex justify-between items-center">
+                <h1 class="text-[4vmax]">Selected Work</h1>
+                <button class="hover-invert border w-[8vmax] h-[3vmax] text-[1.2vmax] rounded-full">
+                    All Work
+                </button>
+            </div>
+            <div class="work-container">
+                <div class="work">
+                    <div class="work-img-container">
+                        <img class="hover-zoom"
+                            src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b981e34f347cacdc73b6_project-01-thumb.webp"
+                            alt="" />
+                    </div>
+                    <div class="work-content">
+                        <h1>Invision Studio</h1>
+                        <button class="hover-invert border rounded-full">
+                            Marketing
+                        </button>
+                    </div>
+                </div>
+                <div class="work">
+                    <div class="work-img-container">
+                        <img class="hover-zoom"
+                            src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b96d86c0c985079d8d60_project-02-thumb.webp"
+                            alt="" />
+                    </div>
+                    <div class="work-content">
+                        <h1>Square Media</h1>
+                        <button class="hover-invert border rounded-full">Branding</button>
+                    </div>
+                </div>
+            </div>
+            <div class="work-container">
+                <div class="work">
+                    <div class="work-img-container">
+                        <img class="hover-zoom"
+                            src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b953a2c1a5706f63bbe1_project-03-thumb.webp"
+                            alt="" />
+                    </div>
+                    <div class="work-content">
+                        <h1>Vision Design</h1>
+                        <button class="hover-invert border rounded-full">
+                            Social Media
+                        </button>
+                    </div>
+                </div>
+                <div class="work">
+                    <div class="work-img-container">
+                        <img class="hover-zoom"
+                            src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6b943f334e17d7007a0ea_project-04-thumb.webp"
+                            alt="" />
+                    </div>
+                    <div class="work-content">
+                        <h1>Design Bros</h1>
+                        <button class="hover-invert border rounded-full">Branding</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- values -->
+        <section id="values">
+            <h1 style="margin-bottom: 3vmax">Our Values</h1>
+            <hr style="margin-bottom: 3vmax" />
+            <div id="value-grid">
+                <div id="value-services" class="value-cards">
+                    <p>SERVICES</p>
+                    <h1>OUR APPROACH TO BRANDING</h1>
+                    <button class="w-[16ch] bg-black text-white rounded-full h-[3vmax] min-h-[4vh]">
+                        About Øliv <span><i class="ri-arrow-right-up-line"></i></span>
+                    </button>
+                </div>
+                <div id="value-impact" class="value-cards">
+                    <p>HELPING BRANDS STAND OUT</p>
+                    <div>
+                        <h1>BOLD MOVES,</h1>
+                        <h1>BIG IMPACT.</h1>
+                    </div>
+                </div>
+                <div id="value-honesty" class="value-cards">
+                    <p>HOW WE WORK WITH OUT CLIENT</p>
+                    <div>
+                        <h1>HONESTY IS THE</h1>
+                        <h1>BEST POLICY.</h1>
+                    </div>
+                </div>
+                <div id="value-collab" class="value-cards">
+                    <p>COLLABORATION IS KEY</p>
+                    <div>
+                        <h1>BUILDING STRONG</h1>
+                        <h1>PARTNERSHIPS.</h1>
+                    </div>
+                </div>
+                <div id="value-approach" class="value-cards">
+                    <p>OUR APPROACH</p>
+                    <div>
+                        <h1>ACHIEVING</h1>
+                        <h1>REAL RESULTS.</h1>
+                    </div>
+                </div>
+                <div id="value-philosophy" class="value-cards">
+                    <p>OUR PHILOSOPHY</p>
+                    <div>
+                        <h1>BUILDING TRUST,</h1>
+                        <h1>NOT PITCHING.</h1>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col justify-center items-center gap-5" style="margin: 5vmax 0">
+                <h1 class="text-[3vmax] max-w-[50vmax] font-semibold" style="margin-top: 5vmax">
+                    Crafting Exceptional Digital Experiences Across All Platforms: Our
+                    Goal at Øliv.
+                </h1>
+                <div id="value-p-container" class="flex gap-5 max-w-[50vmax]">
+                    <p>
+                        At Øliv, our goal is to craft exceptional digital experiences
+                        across all platforms. In today's digitally driven world, having a
+                        strong online presence is paramount for businesses to connect with
+                        their target audience effectively. We understand the importance of
+                        delivering seamless and engaging experiences that leave a lasting
+                        impression.
+                    </p>
+                    <p>
+                        Our team of skilled designers, developers, and digital strategists
+                        collaborate to create customized digital solutions tailored to
+                        your unique business needs. Whether it's designing a user-friendly
+                        website, developing a mobile application, or enhancing your
+                        e-commerce platform, we strive to provide solutions that not only
+                        meet but exceed your expectations.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- team -->
+        <section id="team">
+            <h1 style="margin-bottom: 3vmax; margin-top: 20vmax">OUR TEAM</h1>
+            <hr style="margin-bottom: 3vmax" />
+            <div style="margin: 3vmax 0" class="flex justify-between items-center">
+                <h1 class="text-[4vmax]">Our Team Of Experts</h1>
+                <button class="hover-invert border w-[8vmax] h-[3vmax] text-[1.2vmax] rounded-full">
+                    About Us
+                </button>
+            </div>
+
+            <div id="team-cards" class="flex w-[100%] h-[60vh] gap-5 justify-between">
+                <div style="padding: 3vmax" class="bg-[#F1F6F5] min-w-[25%] flex flex-col justify-around h-[100%]">
+                    <p>JOIN THE TEAM</p>
+                    <h1 class="text-[2.0vmax] w-[60%] font-semibold">Want To Shape The Future Of Branding?</h1>
+                    <p class="w-[60%] text-[#aac0bc]">Join Us And Shape The Future Of Branding Today!</p>
+                    <button class="w-[16ch] bg-black text-white rounded-full h-[3vmax] min-h-[4vh]">
+                        About Øliv <span><i class="ri-arrow-right-up-line"></i></span>
+                    </button>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-member">
+                        <div id="anette" class="team-icons">
+                            <div>
+                                <i class="ri-instagram-line"></i>
+                                <i class="ri-twitter-fill"></i>
+                                <i class="ri-behance-line"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center h-[10%]">
+                        <h1>Annette Black</h1>
+                        <button class="hover-invert border rounded-full">
+                            Branding
+                        </button>
+                        </button>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-member">
+                        <div id="devon" class="team-icons">
+                            <div>
+                                <i class="ri-instagram-line"></i>
+                                <i class="ri-twitter-fill"></i>
+                                <i class="ri-behance-line"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center h-[10%]">
+                        <h1>Devon Lane</h1>
+                        <button class="hover-invert border rounded-full">
+                            Branding
+                        </button>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-member">
+                        <div id="chris" class="team-icons">
+                            <div>
+                                <i class="ri-instagram-line"></i>
+                                <i class="ri-twitter-fill"></i>
+                                <i class="ri-behance-line"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-center h-[10%]">
+                        <h1>Chris Watson</h1>
+                        <button class="hover-invert border rounded-full">
+                            Branding
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+            <!-- reviews -->
+        <div id="reviews" class="w-[100%] h-[100vh] flex flex-col items-end gap-[5vmax] mt-[10vmax]">
+            <div class="flex gap-5 w-[70%]">
+                <div class="min-w-[12rem] max-w-[12rem] shrink-0">
+                    <img class="w-full object-contain" src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418ce6a0062cf2d279e35_client-logo-02.svg" alt="">
+                </div>
+                <div class="flex flex-col gap-5">
+                    <h1 class="text-[2.0vmax] w-[60%] font-semibold">“We couldn't be happier with the branding strategy developed.”</h1>
+                    <p >We approached Øliv for a complete rebranding of our company and we couldn't be happier with the results. Their market research and analysis helped us define our target audience and unique brand positioning. Their team then created a visually compelling logo and consistent branding across all touchpoints.</p>
+                    <p>The new brand has helped us stand out in the market and increase sales. We highly recommend Øliv to any business looking to rebrand or refresh their brand.</p>
+                </div>
+            </div>
+
+            <hr class="w-[70%] ">
+
+            <div class="flex gap-5 w-[70%]">
+                <div class="min-w-[12rem] max-w-[12rem] shrink-0">
+                    <img class="w-full object-contain" src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c418cea9dabef95143b0c1_client-logo-06.svg" alt="">
+                </div>
+                <div class="flex flex-col gap-5">
+                    <h1 class="text-[2.0vmax] w-[60%] font-semibold">“Expert Brand Management from Øliv”</h1>
+                    <p>As a growing business, it was important for us to have a strong and consistent brand. Øliv's brand management services helped us to achieve this. They conducted a thorough brand audit and provided valuable insights and recommendations.</p>
+                    <p>Their ongoing monitoring and implementation of our brand has helped us maintain consistency and stay aligned with our business goals. We couldn't be happier with the results and highly recommend Øliv's brand management services.</p>
+                </div>
+            </div>
         </div>
-      </section>
 
-      <!-- team -->
-      <section id="team"></section>
+        <!-- contact -->
+        <section id="contact" class="flex gap-[2vmax] p-[5vmax] bg-[#F1F6F5]">
+            <h1 class="w-[30%]">contact</h1>
+            <div>
+                <h1>Let's Start Building Your Brand's Story Together</h1>
+                <p>Want To See What A Difference A Strong Brand Can Make? Request A Consultation TODAY</p>
+                <button class="w-[16ch] bg-black text-white rounded-full h-[3vmax] min-h-[4vh]">
+                        Get In Touch <span><i class="ri-arrow-right-up-line"></i></span>
+                    </button>
+            </div>
+        </section>
 
-      <!-- contact -->
-      <section id="contact"></section>
+        <!-- blog -->
+        <section id="blog"></section>
 
-      <!-- blog -->
-      <section id="blog"></section>
-
-      <!-- footer -->
-      <footer></footer>
+        <!-- footer -->
+        <footer></footer>
     </main>
-  </body>
+</body>
+
 </html>
