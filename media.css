@@ -1,83 +1,128 @@
 @media (orientation: portrait) {
-    
-    #nav-menu{
+    #nav-menu {
         flex-direction: column;
         transform: translate(0, 3vh);
     }
 
-    #nav-menu h1{
+    #nav-menu h1 {
         display: none;
     }
 
-    #cards{
+    #cards {
         flex-direction: column;
         height: auto;
     }
 
-    .card{
+    .card {
         height: 40vh;
     }
 
-    .card p,a{
+    .card p,
+    a {
         font-size: 1.5vmax;
     }
 
-    .work-container{
+    .work-container {
         flex-direction: column;
     }
 
-    .work-img-container{
+    .work-img-container {
         width: 100%;
         height: 40vh;
     }
 
-    #value-grid{
+    #value-grid {
         display: flex;
         flex-direction: column;
-        height: 300vh
+        height: 300vh;
     }
 
-    .value-cards h1{
+    .value-cards h1 {
         font-size: 5vmin;
     }
 
-    #value-p-container{
+    #value-p-container {
         flex-direction: column;
     }
 
-    #team-cards{
+    #team-cards {
         flex-direction: column;
         height: 100%;
     }
 
-    #team{
+    #team {
         height: 250vh;
     }
-    
-    #reviews{
-        padding-top: 25vh;
+
+    #reviews {
+        height: auto !important;
+        min-height: unset;
         flex-direction: column;
-        gap: 5vmax;
+        align-items: stretch;
     }
 
-    #reviews div{
+    #reviews > div {
         flex-direction: column;
         width: 100%;
-        gap: 5vmin
     }
 
-    #reviews div h1{
+    #reviews div h1 {
         width: 100%;
     }
 
-    #reviews hr{
+    #reviews hr {
         width: 100%;
+    }
+
+    #contact {
+        flex-direction: column;
+        gap: clamp(1.5rem, 4vw, 2.5rem);
+        height: auto;
+        min-height: unset;
+        padding: clamp(2rem, 5vw, 3rem) clamp(1.25rem, 4vw, 2.5rem);
+    }
+
+    #contact>h1 {
+        width: 100%;
+    }
+
+    #contact>div {
+        width: 100%;
+    }
+
+    #contact>div h1 {
+        width: 100%;
+        line-height: 1.1;
+    }
+
+    #contact>div p {
+        width: 100%;
+    }
+
+    #contact button {
+        height: auto;
+    }
+
+    #blog-grid {
+        flex-direction: column;
+    }
+
+    .blog-card-img {
+        height: auto;
+    }
+
+    #site-footer {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .footer-brand {
+        margin-bottom: 0.5rem;
     }
 }
 
 @media (orientation: landscape) {
-    .ri-menu-line{
+    .ri-menu-line {
         display: none;
     }
-    
 }

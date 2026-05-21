@@ -34,7 +34,7 @@
                         <a href="#">Pages <i class="ri-arrow-drop-down-line"></i></a>
                     </h1>
                     <h1>
-                        <a href="#">Cart <span class="rounded-full bg-[#EdDED5]">0</span></a>
+                        <a class="nav-link-cart" href="#">Cart <span class="rounded-full bg-[#EdDED5]">0</span></a>
                     </h1>
                 </div>
                 <div class="flex items-center">
@@ -436,10 +436,99 @@
         </section>
 
         <!-- blog -->
-        <section id="blog"></section>
+        <section id="blog">
+            <h1 class="section-label">BLOG</h1>
+            <hr class="section-divider" />
+            <div class="section-header flex justify-between items-center">
+                <h1 class="text-[4vmax]">Insights On Branding</h1>
+                <button class="hover-invert border w-[8vmax] h-[3vmax] text-[1.2vmax] rounded-full">
+                    See All
+                </button>
+            </div>
+
+            <div id="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-card-img">
+                        <img class="hover-zoom" src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c6926c3e0cadb265cce971_post-01-thumb-p-500.webp" alt="Brand positioning">
+                    </div>
+                    <h2 class="blog-card-title">The Importance of a Strong Brand Positioning</h2>
+                    <a class="blog-read-more" href="#">Read More</a>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-card-img">
+                        <img class="hover-zoom" src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c692830763057ff261e841_post-02-thumb-p-500.webp" alt="Consistent brand identity">
+                    </div>
+                    <h2 class="blog-card-title">Creating a Consistent Brand Identity Across All Touchpoints</h2>
+                    <a class="blog-read-more" href="#">Read More</a>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-card-img">
+                        <img class="hover-zoom" src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c69293cb2ab32755a1a6d7_post-03-thumb-p-500.webp" alt="Market research in branding">
+                    </div>
+                    <h2 class="blog-card-title">The Role of Market Research in Branding Strategy</h2>
+                    <a class="blog-read-more" href="#">Read More</a>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-card-img">
+                        <img class="hover-zoom" src="https://cdn.prod.website-files.com/63c3f1995d4c354236c944de/63c692a30a57ab0d6c9128fe_post-04-thumb-p-500.webp" alt="Social media and branding">
+                    </div>
+                    <h2 class="blog-card-title">The Impact of Social Media on Branding</h2>
+                    <a class="blog-read-more" href="#">Read More</a>
+                </article>
+            </div>
+        </section>
 
         <!-- footer -->
-        <footer></footer>
+        <footer id="site-footer">
+            <div class="footer-brand">
+                <img class="footer-logo"
+                    src="https://cdn.prod.website-files.com/63c3f1995d4c3581bbc944b5/63c3fed42405e70f33df42ee_logo.svg"
+                    alt="Øliv logo" />
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="ri-twitter-fill"></i></a>
+                    <a href="#" aria-label="Behance"><i class="ri-behance-line"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h2>Pages</h2>
+                <hr />
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+                <button class="footer-cta bg-black text-white rounded-full">More Templates</button>
+            </div>
+
+            <div class="footer-col">
+                <h2>CMS</h2>
+                <hr />
+                <ul class="footer-links">
+                    <li><a href="#">Work</a></li>
+                    <li><a href="#">Work Single</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Blog Single</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Shop Single</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h2>Utility Pages</h2>
+                <hr />
+                <ul class="footer-links">
+                    <li><a href="#">404 Error Page</a></li>
+                    <li><a href="#">Password Protected</a></li>
+                    <li><a href="#">Styleguide</a></li>
+                    <li><a href="#">Licensing</a></li>
+                    <li><a href="#">Changelog</a></li>
+                </ul>
+            </div>
+        </footer>
     </main>
 </body>
 
