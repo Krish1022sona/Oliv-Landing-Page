@@ -219,8 +219,10 @@ nav{
     grid-area: h;
 }
 
-#team{
+#team {
     width: 100%;
+    position: relative;
+    z-index: 1;
 }
 
 .team-cards{
@@ -318,10 +320,15 @@ nav{
 }
 
 #reviews {
+    position: relative;
+    z-index: 2;
+    height: auto !important;
+    min-height: unset;
     gap: clamp(1.5rem, 4vw, 2.5rem) !important;
     margin-top: clamp(2rem, 5vw, 3.5rem) !important;
     padding-top: clamp(1rem, 3vw, 1.5rem);
     margin-bottom: clamp(2rem, 5vw, 3rem);
+    background-color: #fff;
 }
 
 #reviews > div {
